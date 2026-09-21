@@ -5,5 +5,5 @@ format: typst
 
 ```{r}
 library(dplyr)
-filter(iris, Species == "virginica")
+filter(iris, Species == "setosa")
 ```
