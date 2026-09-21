@@ -1,0 +1,9 @@
+---
+title: "Git Practice"
+format: typst
+---
+
+```{r}
+library(dplyr)
+filter(iris, Species == "setosa")
+```
